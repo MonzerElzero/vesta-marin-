@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vista Marin Hotel</title>
+    <!-- css & bootstrap files  -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- quickBookingModal -->
+    <div
+      class="modal fade"
+      id="quickBookingModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+      dir="ltr"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title text-primary" id="exampleModalLabel">
+              Quick Booking
+            </h4>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="user-input" class="col-form-label"
+                  >Number of Guests :</label
+                >
+                <input
+                  type="number"
+                  class="form-control"
+                  id="number"
+                  value="2"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="password-input" class="col-form-label"
+                  >Booking Date:</label
+                >
+                <input
+                  type="date"
+                  class="form-control"
+                  id="password-input"
+                  value="2025-04-25"
+                />
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              onclick="booking('quickBookingModal')"
+            >
+              booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- // quickBookingModal // -->
+
+    <!-- navbar  -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-end" href="#home">
+          <span class="fw-bold me-3 me-md-3 fs-3"> Vista Marin </span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-md-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">
+                الرئيسية</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#room"> الغرف </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#serve"> الخدمات والمرافق </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact"> تواصل معنا </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- // navbar // -->
+
+    <!-- home  -->
+    <section id="home">
+      <div
+        class="container d-flex justify-content-center align-items-center h-100"
+      >
+        <div class="content text-center p-3">
+          <h2 class="home-title mb-3">أستيقظ علي صوت الأمواج</h2>
+          <p class="text-black-50 fs-5 w-75 mx-auto">
+            في قلب الساحل، يجمع فيستا مارين بين الأناقة العصرية وسحر الطبيعة
+            ليقدم لك إقامة ل تُنسى.
+          </p>
+          <div class="button mt-5 text-end">
+            <a href="#serve" class="btn btn-primary ms-1">الخدمات</a>
+            <a
+              href="#"
+              class="btn btn-primary"
+              data-bs-toggle="modal"
+              data-bs-target="#quickBookingModal"
+              >حجز سريع</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- // home // -->
+
+    <!-- room  -->
+    <section id="room">
+      <div class="container">
+        <h2 class="main-title mb-5 pb-2">الغرف</h2>
+        <div class="row mt-3">
+          <div class="col-12 col-md-6 col-lg-3 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/room4.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">
+                  وصف عن الغرفة يوضح الخدمات والمميزات التي تتضمنها هذه الغرقة
+                </p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+                <span class="price text-bold fs-3 my-2 d-block">40.000 ج.س</span>
+                <div class="btn btn-primary d-block"   data-bs-toggle="modal"
+              data-bs-target="#BookingModal">أحجز الأن</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/room3.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">
+                  وصف عن الغرفة يوضح الخدمات والمميزات التي تتضمنها هذه الغرقة
+                </p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+                <span class="price text-bold fs-3 my-2 d-block">25.000 ج.س</span>
+                <div class="btn btn-primary d-block"   data-bs-toggle="modal"
+              data-bs-target="#BookingModal">أحجز الأن</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/room2.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">
+                  وصف عن الغرفة يوضح الخدمات والمميزات التي تتضمنها هذه الغرقة
+                </p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+                <span class="price text-bold fs-3 my-2 d-block">30.000 ج.س</span>
+                <div class="btn btn-primary d-block"   data-bs-toggle="modal"
+              data-bs-target="#BookingModal">أحجز الأن</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/room1.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">
+                  وصف عن الغرفة يوضح الخدمات والمميزات التي تتضمنها هذه الغرقة
+                </p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+                <span class="price text-bold fs-3 my-2 d-block">20.000 ج.س</span>
+                <div class="btn btn-primary d-block"   data-bs-toggle="modal"
+              data-bs-target="#BookingModal">أحجز الأن</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- // room // -->
+
+    <!-- feature -->
+         <section id="feature">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box text-center">
+              <i class="fa-solid fa-wifi fs-1 mb-2"></i>
+              <p class="text-bold fs-4">إنترنت مجاني</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box text-center">
+              <i class="fa fa-map-marker fs-1 mb-2"></i>
+              <p class="text-bold fs-4">موقع مميز</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box text-center">
+              <i class="fa-solid fa-cutlery fs-1 mb-2"></i>
+              <p class="text-bold fs-4">مطاعم عالمية</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box text-center">
+              <i class="fa-solid fa-dollar fs-1 mb-2"></i>
+              <p class="text-bold fs-4">سعر أقتصادي</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- // feature // -->
+
+    <!-- serve -->
+     <section id="serve">
+      <div class="container">
+        <h2 class="main-title mb-5">الخدمات والمرافق</h2>
+        <div class="row mt-3">
+          <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/tr.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">أستمتع بتجربة طعام فاخرة في مطعمنا الذي يقدم مجموعة واسعة من الأطباق العالمية والمحلية , يتميز المطعم بتصميم حديث وجو راقي ويقدم خدمة ممتازة وطعام شهي</p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/gym.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">أستعد لتحقيق أهدافك الرياضية في صالتنا الرياضية الفاخرة , المجهوة بأحدث المعدات والتكنولوجيا .تتميز الصالة بمساحة واسعة وتصميم حديث</p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+            <div class="room">
+              <div class="img-box">
+                <img src="./image/sw.jpg" alt="room1" class="img-fluid" />
+              </div>
+              <div class="text-center p-3">
+                <p class="clamp">أسترخ في مسبحنا الفاخر , الذي يعد الأفضل في المدينة . يتميز المسبح بمساحة كبيرة ومياه نقية, ويحيط به منظر خلاب للمدينة أستمتع بالشمس والأسترخاء علي الكراسي المريحة </p>
+                <div class="star">
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                  <i class="fa-solid fa-star fs-5 bg-yellow"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+     </section>
+    <!-- // serve // -->
+
+    <!-- footer  -->
+     <footer id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-6 mb-2 mb-lg-0">
+             <h2 class="brand">Vista Marin</h2>
+             <p>تجربة الرفاهية بين يديك , في قلب الساحل، يجمع فيستا مارين بين األناقة العصرية 
+وسحر الطبيعة ليقدم لك إقامة ل تُنسى."</p>
+          </div>
+                    <div class="col-6 col-lg-3">
+            <h3 class="mb-2">روابط مهمة</h3>
+            <ul>
+              <li>
+                <a href="#home" class="text-black-50 text-bold mb-1 fs-5"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a href="#room" class="text-black-50 text-bold mb-1 fs-5">
+                  الغرف</a
+                >
+              </li>
+              <li>
+                <a href="#portfolio" class="text-black-50 text-bold mb-1 fs-5">
+                  الخدمات والمرافق</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h3 class="mb-2">تواصل معنا</h3>
+            <ul class="list-unstyled pt-2 text-black">
+              <li class="mb-2">
+                <i
+                  class="fa-brands fa-tiktok fs-4"
+                  style="color: rgb(0, 0, 0)"
+                ></i>
+                <span class="fs-6 text-bold fs-5 text-light"> : vista marin</span>
+              </li>
+              <li class="mb-2">
+                <i
+                  class="fa-brands fa-instagram fs-4"
+                  style="color: rgb(255, 81, 0)"
+                ></i>
+                <span class="fs-6 text-bold fs-5 text-light"> : vista marin</span>
+              </li>
+              <li class="mb-2">
+                <i class="fa-brands fa-whatsapp fs-4" style="color: green"></i>
+                : <span class="fs-6 text-bold fs-5 text-light" dir="ltr"> +249 110937529</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr>
+        <p class="text-center text-bold fs-5 mb-0">&copy; جميع الحقوق محفوظة - <span style="color: #000;">منصة تفائل </span></p>
+      </div>
+        </div>
+      </div>
+     </footer>
+    <!-- // footer // -->
+    <!-- bookingModal  -->
+       <div
+      class="modal fade"
+      id="BookingModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+      dir="ltr"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title text-primary" id="exampleModalLabel">
+              Quick Booking
+            </h4>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="user-input" class="col-form-label"
+                  >Guest Name :</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="number"
+                  value="mohammed"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="user-input" class="col-form-label"
+                  >Number of Guests :</label
+                >
+                <input
+                  type="number"
+                  class="form-control"
+                  id="number"
+                  value="2"
+                />
+              <div class="mb-3">
+                <label for="user-input" class="col-form-label"
+                  >Nationality :</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="number"
+                  value="sudanese"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="password-input" class="col-form-label"
+                  >Booking Date:</label
+                >
+                <input
+                  type="date"
+                  class="form-control"
+                  id="password-input"
+                  value="2025-04-25"
+                />
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              onclick="booking('BookingModal')"
+            >
+              booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- // bookingModal // -->
+  </body>
+  <!-- js & bootstrap file  -->
+  <script src="js/all.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</html>
